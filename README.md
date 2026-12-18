@@ -1,160 +1,93 @@
 <div align="center">
-    <img src="media/debugging_is_twice_as_hard.png" alt="quote by Brian Kernighan" align="center" width=55% />
-</div> 
+    <a href="https://x.com/karpathy" target="_blank">
+        <img src="media/karpathy_english.png" alt="Andrej Karpathy: The hottest new programming language is English" width="55%" />
+    </a>
+</div>
 
-## Hey There! ✌🏽
+<h2 align="center">Eric Townes</h2>
+<p align="center"><em>Data analytics roots. Founder at EQ Catalyst. I write system specs in plain English, enforce them with deterministic Python tests, and ship practical tools for human emotional literacy.</em></p>
 
-<img src="media/intro.gif" alt="intro gif" width="70%" /><br>
+<p align="center">
+    <a href="https://www.linkedin.com/in/eric-townes-137279286" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+    &nbsp;
+    <a href="https://eqcatalyst.substack.com" target="_blank"><img src="https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack"/></a>
+</p>
 
-<table>
-    <tr>
-        <td align="center">
-            &nbsp; <a href="https://www.linkedin.com/in/eric-townes-137279286" target="_blank">
-                <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/></a> &nbsp; 
-            <br>
-            &nbsp; <a href="https://www.youtube.com/@surlydata3125" target="_blank">
-                <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="LinkedIn Badge"/></a> &nbsp; 
-            <br><br>
-            &nbsp; <a href="mailto:ericltownes@gmail.com?subject=Saw your profile&body=">
-                <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail Badge"/></a> &nbsp; 
-            <br>
-        </td>
-        <td>
-            <a href="https://git.io/streak-stats">
-                <img src="http://github-readme-streak-stats.herokuapp.com?user=eltownes&hide_border=true&exclude_days=Sun%2CSat&card_width=400&hide_total_contributions=true" alt="GitHub Streak" />
-            </a>
-        </td>
-    </tr>
-</table><br>
+---
 
-## About Me 🧑🏽‍💻
+## EQ Catalyst 🧠
 
-🪖 &nbsp; Enrolled in <a href="https://skilldistillery.com/" target="_blank">Skill 
-Distillery's</a> Full-Stack Development with Java
-until <span><em><strong>3 June 2024</strong></em><span> as a VET TEC beneficiary.<br>
-📚 &nbsp; B.S. in Information Studies from <a href="https://www.usf.edu/" target="_blank">Uni of S. FL</a> /
-concentration in Data Science and Analytics using R .<br>
-🚴🏽‍ &nbsp; Really enjoy cycling - raced a couple of sanctioned events with 1 top 10 finish!<br>
-🗺️ &nbsp; Bilingual in English and Dutch - do need to brush up on conversational Spanish.<br>
-💧 &nbsp; Slowly learning PMI's Agile/Scrum and Azure Cloud's platform.<br>
-<br>
+Founder and **Six Seconds Certified Practitioner** building a publication and interactive toolkit for emotional literacy: book breakdowns mapped through Plutchik's wheel and the Six Seconds model, with free tools on the website.
+
+* 🌐 &nbsp; <a href="https://eqcatalyst.life" target="_blank">eqcatalyst.life</a><br>
+* ✉️ &nbsp; <a href="https://eqcatalyst.substack.com" target="_blank">eqcatalyst.substack.com</a><br>
+
+## What I'm Building 🧪
+
+I run a small multi-agent workbench that ships real content and real sites. It is private, so here is the shape of it:
+
+* **Peer agents with scoped lanes:** a chief-of-staff agent plus specialists for the website, the Substack channel, the engineering and git lane, and a few others. Each owns its own folders and commits only its own files.
+* **Rules and skills as the "source code":** `AGENTS.md`, rule files, and on-demand skills are plain English programs. Root context stays lean; detail loads only when needed.
+* **One upstream source of truth:** canonical Markdown specs govern voice, design tokens, pricing, and legal boundaries; web and publication surfaces compile from them without drift.
+* **Pipelines that call Gemini:** Python scripts on the `google-genai` Interactions API with zero server-side retention, jittered retries, and model choices driven from a single config doc.
+
+## How I Work 🧭
+
+* **Human in the loop:** build a stage, double-check it, commit, then move to the next stage.
+* **Local first:** every edit and commit stays local. Anything live (site deploy, git push) needs an explicit command.
+* **Tests over vibes:** deterministic Python checks (unit tests, byte budgets, formatting rules) catch what an LLM would eyeball and miss.
 
 ## Tools 🛠️
 
-* #### Learning / Using: &nbsp; <span style="font-size: 0.60em;">(...skilled by 3 June '24)
-</span>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat&logo=googlegemini&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat&logo=modelcontextprotocol&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat&logo=firebase&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-<table>
-  <tr>
-    <td><img src="media/html5-color.svg" alt="HTML5" width="50"></td>
-    <td><img src="media/css3-color.svg" alt="CSS3" width="50"></td>
-    <td><img src="media/javascript-color.svg" alt="Javascript" width="50"></td>
-    <td><img src="media/java-svgrepo-com.svg" alt="Java" width="50"></td>    
-    <td><img src="media/mysql.png" alt="MySQL" width="75"></td>    
-  </tr>
-  <tr>
-    <td><img src="media/spring-color.svg" alt="Figma" width="50"></td>
-    <td><img src="media/springboot-color.svg" alt="SpringBoot" width="50"></td>
-    <td><img src="media/microsoftazure-color.svg" alt="MySQL" width="50"></td>
-  </tr>
-</table>
+* **Daily:** Python, Gemini API, MCP servers, agent rules and skills, HTML/CSS/JS, unit testing.
+* **Roots:** R and the Tidyverse, Tableau, Alteryx.
+* **Trained:** full-stack Python with Javascript and MySQL.
 
-* #### Used: 😢
+## About Me 🧑🏽‍💻
 
-<table>
-  <tr>
-    <td><img src="media/r-color.png" alt="R" width="50"></td>
-    <td><img src="media/rstudio.png" alt="RStudio" width="100"></td>
-    <td><img src="media/tidyverse.svg" alt="Tidyverse" width="50"></td>
-    <td><img src="media/tidymodels.svg" alt="Tidymodels" width="50"></td>
-    <td><img src="media/tableau.png" alt="Tableau" width="100"></td>
-    <td><img src="media/alteryx.png" alt="Alteryx" width="75"></td>
-  </tr>
-</table>
+* 📚 &nbsp; USF B.S. in Information Studies (Data Science & Analytics, R)
+* 🧠 &nbsp; Certified by Six Seconds, The Emotional Intelligence Network
+* 🪖 &nbsp; U.S. military veteran; Python & JavaScript software training (VET TEC)
+* 🗺️ &nbsp; Bilingual in English and Dutch
 
 <br>
 
 * <details>
-    <summary>Minimalist 🌐 🔗 links</summary><br>
+    <summary><b>🗄️ Archive: analytics projects</b></summary><br>
 
-    * <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">MDN Web</a>.
-    * <a href="https://openjdk.org/" target="_blank">OpenJDK</a>.
-    * <a href="https://spring.io/projects/spring-framework/" target="_blank">Spring Framework</a>.
-    * <a href="https://learn.microsoft.com/en-us/azure/spring-apps/" target="_blank">Spring 
-      on Azure</a>.
-    * <a href="https://www.statlearning.com/" target="_blank">An Introduction to Statistical Learning</a>.    
+    📑 &nbsp; <b>Surly 😡 Data:</b> a little statistical counseling for bad-tempered data (machine learning). Mostly captures USF's <em>Predictive Analytics</em> course.
 
+    * R and the tidy paradigm: predict credit worthiness for new applications at Small Bank USA.
+        * <a href="https://www.youtube.com/watch?v=bW47QDyInDo" target="_blank">Business summary on YT</a> and the <a href="https://github.com/surlydata/Surly-Data/blob/main/Credit%20Worthiness/Credit%20Worthiness.pptx" target="_blank">PowerPoint on GitHub</a> (hint: 'view raw').
+        * <a href="https://www.youtube.com/watch?v=-j7Wko_C374" target="_blank">Code review on YT</a> and the <a href="https://github.com/surlydata/Surly-Data/tree/main/Credit%20Worthiness" target="_blank">GitHub directory</a>.
+    * <a href="https://www.alteryx.com/" target="_blank">Alteryx</a> no-code analytics: predict diabetes with the Pima Indians Diabetes Dataset.
+        * <a href="https://www.youtube.com/watch?v=T2I1sy6X38s&t=4s" target="_blank">GUI-based ML workflow on YT</a> and the <a href="https://github.com/surlydata/Surly-Data/tree/main/Pima%20Indians%20Diabetes" target="_blank">GitHub directory</a>.
+        * <a href="https://www.youtube.com/watch?v=HIquVB1o3DM" target="_blank">Confusion Matrix deep dive on YT</a> and the <a href="https://github.com/surlydata/Surly-Data/tree/main/Confusion%20Matrix" target="_blank">GitHub directory</a>.
 
-</details><br>
+    📑 &nbsp; An experimental R package that explores the CoinGecko crypto API (<a href="https://github.com/eltownes/CryptoR/blob/main/CryptoR_Vignette.pdf" target="_blank">pdf vignette</a>).<br>
+    📑 &nbsp; A <a href="https://public.tableau.com/app/profile/eric.townes/viz/WorldReligions_15880970461920/Panorama" target="_blank">Tableau dashboard</a> exploring world religions (a warning pops up because it links to a YT video). The <a href="https://github.com/eltownes/USF-LIS4317/tree/master/Final%20Project" target="_blank">GitHub README</a>.<br>
+    📑 &nbsp; Micro blog posts from USF analytics courses:
 
-## Notes 📓
+    * <a href="https://et-lis4761.blogspot.com" target="_blank">Data & Text Mining</a> and its <a href="https://github.com/eltownes/USF-LIS4761" target="_blank">GitHub README</a>.
+    * <a href="https://et-lis4317.blogspot.com" target="_blank">Visual Analytics</a> and its <a href="https://github.com/eltownes/USF-LIS4317" target="_blank">GitHub README</a>.
+    * <a href="https://et-lis4273.blogspot.com" target="_blank">Statistics and Analytics</a> and its <a href="https://github.com/eltownes/USF-LIS4273" target="_blank">GitHub README</a>.
+    * <a href="https://et-lis4370.blogspot.com" target="_blank">R Programming</a> and its <a href="https://github.com/eltownes/USF-LIS4370" target="_blank">GitHub README</a>.
 
-🗒️ &nbsp; <a href="notes.md" target="_blank">Hodge podge of tech snippets</a><br><br>
+    🗒️ &nbsp; <a href="notes.md" target="_blank">Hodge podge of tech snippets</a>
 
-## Portfolio 📚
+</details>
 
-📑 &nbsp; Skill Distillery projects - coming.<br>
+<br>
 
-📑 &nbsp; <a href="https://eltownes.github.io/eltownes/codeup-projects.html" target="_blank">Codeup projects
-page ( school abruptly disbanded at week 11 of 20 ).</a><br>
-
-📑 &nbsp; Surly 😡 Data: a little bit of statistical counseling for bad-tempered data i.e. machine learning.
-
-* Mostly captures USF's final course: <em>Predictive Analytics</em> along with some quasi capstone stuff.
-    * R and its tidy paradigm.
-        * Predict credit worthiness for new applications at Small Bank USA.
-            * <a href="https://www.youtube.com/watch?v=bW47QDyInDo" target="_blank">Business summary on YT</a> and
-              the <a href="https://github.com/surlydata/Surly-Data/blob/main/Credit%20Worthiness/Credit%20Worthiness.pptx" target="_blank">
-              PowerPoint on GitHub</a> (hint: 'view raw').
-            * <a href="https://www.youtube.com/watch?v=-j7Wko_C374" target="_blank">Code review on YT</a> and
-              the <a href="https://github.com/surlydata/Surly-Data/tree/main/Credit%20Worthiness" target="_blank">
-              GitHub directory</a>.
-    * <a href="https://www.alteryx.com/" target="_blank">Alteryx's</a> no-code/low-code analytics platform.
-        * Predict diabetes using the Pima Indians Diabetes Dataset.
-            * <a href="https://www.youtube.com/watch?v=T2I1sy6X38s&t=4s" target="_blank">GUI-based ML workflow on YT</a>
-              and
-              the <a href="https://github.com/surlydata/Surly-Data/tree/main/Pima%20Indians%20Diabetes" target="_blank">
-              GitHub directory</a>.
-            * <a href="https://www.youtube.com/watch?v=HIquVB1o3DM" target="_blank">Deeper dive of the Confusion Matrix
-              on YT</a> and
-              the <a href="https://github.com/surlydata/Surly-Data/tree/main/Confusion%20Matrix" target="_blank"> GitHub
-              directory</a>.
-
-📑 &nbsp; An experimental R
-Package (<a href="https://github.com/eltownes/CryptoR/blob/main/CryptoR_Vignette.pdf" target="_blank">pdf vignette on
-GitHub</a>)
-that explores a core feature of the CoinGecko cryptocurrency API.<br>
-
-📑 &nbsp;
-A <a href="https://public.tableau.com/app/profile/eric.townes/viz/WorldReligions_15880970461920/Panorama" target="_blank">
-Tableau interactive dashboard</a> published on Tableau Public that explores
-world religions. FYA, a warning pops up because the dashboard links to a YT video.
-The <a href="https://github.com/eltownes/USF-LIS4317/tree/master/Final%20Project" target="_blank"> GitHub
-README</a>.<br>
-
-📑 &nbsp; Micro blog posts covering some of USF's analytics courses.
-
-* <a href="https://et-lis4761.blogspot.com" target="_blank">Data & Text Mining</a> and
-  the <a href="https://github.com/eltownes/USF-LIS4761" target="_blank"> GitHub README</a>.
-* <a href="https://et-lis4317.blogspot.com" target="_blank">Visual Analytics</a> and
-  the <a href="https://github.com/eltownes/USF-LIS4317" target="_blank"> GitHub README</a>.
-* <a href="https://et-lis4273.blogspot.com" target="_blank">Statistics and Analytics</a> and
-  the <a href="https://github.com/eltownes/USF-LIS4273" target="_blank"> GitHub README</a>.
-* <a href="https://et-lis4370.blogspot.com" target="_blank">R Programming</a> and
-  the <a href="https://github.com/eltownes/USF-LIS4370" target="_blank"> GitHub README</a>.
-  <br><br>
-
-## Stats 🧮
-
-<table>
-    <tr>
-        <td style=" text-align: center; vertical-align: top;">
-            <img src="https://github-readme-stats.vercel.app/api?username=eltownes&custom_title=Eric%20Townes%27%20GitHub%20stats&&show_icons=true&theme=default&title_color=FF8000&icon_color=FF8000" alt="Eric's GitHub stats">
-        </td>
-    </tr>
-    <tr>
-        <td style="text-align: center; vertical-align: top;">
-            <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eltownes&layout=compact&theme=default&title_color=FF8000&icon_color=FF8000" alt="Top languages">            
-        </td>
-    </tr>
-</table>
+<div align="center">
+    <img src="media/debugging_is_twice_as_hard.png" alt="Brian Kernighan: debugging is twice as hard as writing the code in the first place" width="45%" />
+</div>
