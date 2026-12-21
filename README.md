@@ -11,6 +11,8 @@
     <a href="https://www.linkedin.com/in/eric-townes-137279286" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
     &nbsp;
     <a href="https://eqcatalyst.substack.com" target="_blank"><img src="https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack"/></a>
+    &nbsp;
+    <a href="https://eqcatalyst.life" target="_blank"><img src="https://img.shields.io/badge/eqcatalyst.life-4D654D?style=for-the-badge" alt="EQ Catalyst"/></a>
 </p>
 
 ---
@@ -27,15 +29,15 @@ Founder and **Six Seconds Certified Practitioner** building a publication and in
 I run a small multi-agent workbench that ships real content and real sites. It is private, so here is the shape of it:
 
 * **Peer agents with scoped lanes:** a chief-of-staff agent plus specialists for the website, the Substack channel, the engineering and git lane, and a few others. Each owns its own folders and commits only its own files.
-* **Rules and skills as the "source code":** `AGENTS.md`, rule files, and on-demand skills are plain English programs. Root context stays lean; detail loads only when needed.
+* **Rules and skills as the "source code":** `AGENTS.md`, rule files, and on-demand skills are plain English programs. Root context stays lean; detail loads only when needed, plus explicit authorization gates and strict IP/client air-gaps.
 * **One upstream source of truth:** canonical Markdown specs govern voice, design tokens, pricing, and legal boundaries; web and publication surfaces compile from them without drift.
-* **Pipelines that call Gemini:** Python scripts on the `google-genai` Interactions API with zero server-side retention, jittered retries, and model choices driven from a single config doc.
+* **Pipelines that call Gemini:** Python scripts on the `google-genai` Interactions API with zero server-side retention, multimodal extraction and schema-enforced JSON evaluations scored in Python (fail-closed, never regex-scraped), shared thinking-token cost metering, and model/caching config driven from a single Markdown doc.
 
 ## How I Work 🧭
 
 * **Human in the loop:** build a stage, double-check it, commit, then move to the next stage.
 * **Local first:** every edit and commit stays local. Anything live (site deploy, git push) needs an explicit command.
-* **Tests over vibes:** deterministic Python checks (unit tests, byte budgets, formatting rules) catch what an LLM would eyeball and miss.
+* **Tests over vibes:** deterministic Python checks (unit tests, governance specs, byte budgets, formatting rules) catch what an LLM would eyeball and miss.
 
 ## Tools 🛠️
 
@@ -48,9 +50,9 @@ I run a small multi-agent workbench that ships real content and real sites. It i
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat&logo=firebase&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-* **Daily:** Python, Gemini API, MCP servers, agent rules and skills, HTML/CSS/JS, unit testing.
+* **Daily:** Python, Pydantic, Gemini API, MCP servers, agent rules and skills, HTML/CSS/JS, unit testing.
 * **Roots:** R and the Tidyverse, Tableau, Alteryx.
-* **Trained:** full-stack Python with Javascript and MySQL.
+* **Trained:** full-stack Python with JavaScript and MySQL.
 
 ## About Me 🧑🏽‍💻
 
