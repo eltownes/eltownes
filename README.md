@@ -32,12 +32,13 @@ I run a small multi-agent workbench that ships real content and real sites. It i
 * **Rules and skills as the "source code":** `AGENTS.md`, rule files, and on-demand skills are plain English programs. Root context stays lean; detail loads only when needed, plus explicit authorization gates and strict IP/client air-gaps.
 * **One upstream source of truth:** canonical Markdown specs govern voice, design tokens, pricing, and legal boundaries; web and publication surfaces compile from them without drift.
 * **Pipelines that call Gemini:** Python scripts on the `google-genai` Interactions API with zero server-side retention, multimodal extraction and schema-enforced JSON evaluations scored in Python (fail-closed, never regex-scraped), shared thinking-token cost metering, and model/caching config driven from a single Markdown doc.
+* **Two-stage pseudonymization pipeline:** raw client files stay in a separate Google Workspace account/drive (external sharing off), distinct from the personal account used for AI dev tooling; local zero-AI Python scripts destructively redact PDFs and strip CSVs (PyMuPDF `apply_redactions`, salted HMAC-SHA256 -> base36 `cid_<8char>` IDs, metadata wiping, residual re-scan gate, zero-PII stdout), pushing only sanitized files one way into a transient inbox before any model reads them.
 
 ## How I Work 🧭
 
 * **Human in the loop:** build a stage, double-check it, commit, then move to the next stage.
 * **Local first:** every edit and commit stays local. Anything live (site deploy, git push) needs an explicit command.
-* **Tests over vibes:** deterministic Python checks (unit tests, governance specs, byte budgets, formatting rules) catch what an LLM would eyeball and miss.
+* **Tests over vibes:** deterministic Python checks (unit tests, prompt-to-code schema contracts, governance specs, byte budgets, Node `vm` JS smoke tests, formatting rules) catch what an LLM would eyeball and miss.
 
 ## Tools 🛠️
 
@@ -50,7 +51,7 @@ I run a small multi-agent workbench that ships real content and real sites. It i
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat&logo=firebase&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-* **Daily:** Python, Pydantic, Gemini API, MCP servers, agent rules and skills, HTML/CSS/JS, unit testing.
+* **Daily:** Python, Pydantic, SQLite FTS5, PyMuPDF, Gemini API, MCP servers, agent rules and skills, HTML/CSS/JS, unit testing.
 * **Roots:** R and the Tidyverse, Tableau, Alteryx.
 * **Trained:** full-stack Python with JavaScript and MySQL.
 
