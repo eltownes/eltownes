@@ -22,6 +22,7 @@
 Founder and **Six Seconds Certified Practitioner** building a publication and interactive toolkit for emotional literacy: book breakdowns mapped through Plutchik's wheel and the Six Seconds model, with free tools on the website.
 
 * 🌐 &nbsp; <a href="https://eqcatalyst.life" target="_blank">eqcatalyst.life</a><br>
+* 🧭 &nbsp; <a href="https://tools.eqcatalyst.life/emo-lit-guide/" target="_blank">3D Emotion Navigator</a> (live interactive tool)<br>
 * ✉️ &nbsp; <a href="https://eqcatalyst.substack.com" target="_blank">eqcatalyst.substack.com</a><br>
 
 ## What I'm Building 🧪
@@ -33,6 +34,7 @@ I run a small multi-agent workbench that ships real content and real sites. It i
 * **One upstream source of truth:** canonical Markdown specs govern voice, design tokens, pricing, and legal boundaries; web and publication surfaces compile from them without drift.
 * **Pipelines that call Gemini:** Python scripts on the `google-genai` Interactions API with zero server-side retention, multimodal extraction and schema-enforced JSON evaluations scored in Python (fail-closed, never regex-scraped), shared thinking-token cost metering, and model/caching config driven from a single Markdown doc.
 * **Two-stage pseudonymization pipeline:** raw client files stay in a separate Google Workspace account/drive (external sharing off), distinct from the personal account used for AI dev tooling; local zero-AI Python scripts destructively redact PDFs and strip CSVs (PyMuPDF `apply_redactions`, salted HMAC-SHA256 -> base36 `cid_<8char>` IDs, metadata wiping, residual re-scan gate, zero-PII stdout), pushing only sanitized files one way into a transient inbox before any model reads them.
+* **Two-tier static + API web app on GCP/Firebase:** `tools.eqcatalyst.life/emo-lit-guide/` serves a `21 KB` zero-prose graph skeleton from Firebase Hosting (strict CSP, zero analytics cookies, 3-theme shell) backed by a stdlib Python Cloud Run API (`--max-instances=1`, in-RAM pre-serialized JSON, `private` `Cache-Control`, LRU-bounded right-most untrusted `X-Forwarded-For` sliding-window rate limiter, `USD 0/mo` free tier).
 
 ## How I Work 🧭
 
@@ -51,7 +53,7 @@ I run a small multi-agent workbench that ships real content and real sites. It i
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat&logo=firebase&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-* **Daily:** Python, Pydantic, SQLite FTS5, PyMuPDF, Gemini API, MCP servers, agent rules and skills, HTML/CSS/JS, unit testing.
+* **Daily:** Python, Pydantic, SQLite FTS5, PyMuPDF, Gemini API, Cloud Run, Docker, MCP servers, agent rules and skills, HTML/CSS/JS, unit testing.
 * **Roots:** R and the Tidyverse, Tableau, Alteryx.
 * **Trained:** full-stack Python with JavaScript and MySQL.
 
